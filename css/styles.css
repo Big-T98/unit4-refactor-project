@@ -1,0 +1,50 @@
+/* ==========================================
+   Refactored Guessing Game Styles
+   This is done for you! Don't touch this file.
+   ========================================== */
+
+body {
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  background: linear-gradient(135deg, #134e5e 0%, #71b280 100%);
+  padding: 40px;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.card {
+  background: white;
+  padding: 36px;
+  border-radius: 16px;
+  max-width: 500px;
+  margin: 40px auto;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+.card h1 {
+  color: #134e5e;
+  margin-top: 0;
+  margin-bottom: 8px;
+  font-size: 30px;
+}
+
+.card .subtitle {
+  color: #888;
+  font-style: italic;
+  margin-bottom: 24px;
+  font-size: 15px;
+}
+
+.card .result-text {
+  color: #134e5e;
+  font-size: 24px;
+  font-weight: bold;
+  line-height: 1.4;
+  margin: 20px 0;
+}
+
+.card .stats-text {
+  color: #555;
+  font-size: 16px;
+  margin-top: 16px;
+}
